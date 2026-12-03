@@ -12,7 +12,7 @@ Personal collection of cool fonts I come across.
 
 - [Fira Sans](https://fonts.google.com/specimen/Fira+Sans)
 - [Open Sans](https://fonts.google.com/specimen/Open+Sans)
-
+- [Mona Sans](https://fonts.google.com/specimen/Mona+Sans) _- GitHub font_
 
 # Neo Grotesque
 
